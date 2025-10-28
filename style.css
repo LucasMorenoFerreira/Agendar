@@ -1,0 +1,219 @@
+/* ==== RESET ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #007bff, #00c3ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* ==== NAVBAR ==== */
+  .navbar {
+    width: 100%;
+    background-color: #0056b3;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar h1 {
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .nav-links a,
+  .nav-links button {
+    color: white;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover,
+  .nav-links button:hover {
+    text-decoration: underline;
+  }
+  
+  /* ==== CONTAINERS ==== */
+  .login-container,
+  .agenda-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 95%;
+    max-width: 800px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  /* ==== FORM ==== */
+  .input-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  
+  input,
+  select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* ==== CALENDÁRIO ==== */
+  .calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 15px;
+  }
+  
+  .day {
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .day:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .day.ocupado {
+    background-color: #ff4d4d;
+    color: white;
+    cursor: not-allowed;
+  }
+  
+  /* ==== HORÁRIOS ==== */
+  .horarios {
+    margin-top: 20px;
+  }
+  
+  .horario-btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .horario-btn.ocupado {
+    background-color: #aaa;
+    cursor: not-allowed;
+  }
+  
+  .horario-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  /* ==== ITENS ==== */
+  .agendamento-item {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    text-align: left;
+  }
+  
+  .btn-remover {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+  }
+  
+  .btn-remover:hover {
+    background-color: #b02a37;
+  }
+  /* ==== PAINEL ADMIN ==== */
+.tabela-admin {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .tabela-admin th,
+  .tabela-admin td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .tabela-admin th {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .tabela-admin tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .tabela-admin tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .tabela-admin button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .tabela-admin button:hover {
+    background-color: #b02a37;
+  }
+  

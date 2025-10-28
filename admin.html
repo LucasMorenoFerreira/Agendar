@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Admin - Time Sincra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="agenda-container">
+    <h2>🔐 Painel de Administração</h2>
+    <p>Gerencie todos os agendamentos dos laboratórios abaixo:</p>
+
+    <div id="filtrosAdmin" class="filtros">
+      <label for="filtroLab">Laboratório:</label>
+      <select id="filtroLab">
+        <option value="">Todos</option>
+        <option value="1">Laboratório 1</option>
+        <option value="2">Laboratório 2</option>
+        <option value="3">Laboratório 3</option>
+      </select>
+    </div>
+
+    <table class="tabela-admin" id="tabelaAdmin">
+      <thead>
+        <tr>
+          <th>Laboratório</th>
+          <th>Professor</th>
+          <th>Data</th>
+          <th>Horário</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody id="listaAdmin"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
